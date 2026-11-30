@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trankus privacy policy</title>
+    <meta name="description" content="What the Trankus Chrome extension stores, what it reads, and where that data goes." />
+    <style>
+      :root {
+        --ink: #15131c;
+        --stage: #1d1a27;
+        --rail: #353046;
+        --chalk: #f1eef7;
+        --haze: #a8a2ba;
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        background: var(--ink);
+      }
+      body {
+        margin: 0;
+        background: var(--ink);
+        color: var(--chalk);
+        font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .heat {
+        display: flex;
+        height: 6px;
+      }
+      .heat span {
+        flex: 1;
+      }
+      main {
+        max-width: 68ch;
+        margin: 0 auto;
+        padding: 48px 16px 72px;
+      }
+      .mark {
+        display: flex;
+        align-items: flex-end;
+        gap: 3px;
+        height: 22px;
+        margin-bottom: 20px;
+      }
+      .mark i {
+        display: block;
+        width: 5px;
+        border-radius: 1px 1px 0 0;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.15;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 1.15rem;
+        line-height: 1.3;
+        font-weight: 700;
+        margin: 40px 0 10px;
+      }
+      p,
+      li {
+        color: var(--haze);
+      }
+      p {
+        margin: 0 0 14px;
+      }
+      ul {
+        margin: 0 0 14px;
+        padding-left: 20px;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      strong {
+        color: var(--chalk);
+        font-weight: 650;
+      }
+      code {
+        font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        background: var(--stage);
+        border: 1px solid var(--rail);
+        border-radius: 4px;
+        padding: 1px 5px;
+        color: var(--chalk);
+      }
+      .date {
+        font-size: 0.9rem;
+        color: var(--haze);
+        margin-bottom: 28px;
+      }
+      .short {
+        background: var(--stage);
+        border: 1px solid var(--rail);
+        border-left: 3px solid #8bd94a;
+        border-radius: 8px;
+        padding: 16px 18px;
+        margin: 28px 0 8px;
+      }
+      .short h2 {
+        margin-top: 0;
+      }
+      .short p {
+        margin: 0;
+        color: var(--chalk);
+      }
+      footer {
+        margin-top: 48px;
+        padding-top: 16px;
+        border-top: 1px solid var(--rail);
+        font-size: 0.9rem;
+        color: var(--haze);
+      }
+      @media (max-width: 480px) {
+        main {
+          padding-top: 32px;
+        }
+        h1 {
+          font-size: 1.6rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="heat" aria-hidden="true">
+      <span style="background: #2ec4d6"></span>
+      <span style="background: #8bd94a"></span>
+      <span style="background: #f7783a"></span>
+      <span style="background: #e8368f"></span>
+    </div>
+    <main>
+      <div class="mark" aria-hidden="true">
+        <i style="height: 40%; background: #2ec4d6"></i>
+        <i style="height: 65%; background: #8bd94a"></i>
+        <i style="height: 100%; background: #f7783a"></i>
+        <i style="height: 78%; background: #e8368f"></i>
+      </div>
+      <h1>Trankus privacy policy</h1>
+      <p class="date">Effective date: 30 November 2026</p>
+
+      <p>
+        Trankus is a Chrome extension for preparing DJ sets. It shows a digging panel on SoundCloud and YouTube, and a Set
+        Builder page where saved tracks are arranged into a set. This policy explains what it handles and where that data
+        goes.
+      </p>
+
+      <section class="short">
+        <h2>The short version</h2>
+        <p>
+          Trankus keeps everything on your computer. There is no Trankus server, no account, no analytics and no
+          advertising. We never receive your data, so we cannot sell or share it.
+        </p>
+      </section>
+
+      <h2>What Trankus stores</h2>
+      <p>
+        Everything below is saved in your Chrome profile using Chrome's extension storage (<code>chrome.storage.local</code>),
+        on your device only:
+      </p>
+      <ul>
+        <li>
+          Tracks you save: title, artist, link, artwork link, duration, and anything you add yourself, such as intensity, BPM,
+          key, mood, notes and the styles you file them under. If Listen heard the track, the numbers it worked out (see
+          Listen below).
+        </li>
+        <li>
+          Styles you create: their traits, red flags, BPM range and anchor tracks, and the examples you taught them (numbers
+          only, see Listen below).
+        </li>
+        <li>Sets you build: blocks, track order, notes and the tracks you have ticked as ready.</li>
+        <li>
+          Listening history: tracks that played while a dig session was active, and if you saved or skipped them. DJ
+          Prep uses this to tell you when you have already heard a track. For the last 1,000 tracks Listen heard, it also
+          keeps Listen’s numbers, even if you didn’t save the track, so playing it again shows the earlier result instead
+          of listening again.
+        </li>
+        <li>Settings, such as how often the ear check appears.</li>
+      </ul>
+
+      <h2>What Trankus reads on websites</h2>
+      <p>Trankus only runs on soundcloud.com and www.youtube.com. On those sites it reads:</p>
+      <ul>
+        <li>the track or video that is playing, including its title, uploader, link, artwork and whether it is playing;</li>
+        <li>on a SoundCloud track page, the track shown on the page;</li>
+        <li>on a playlist page, the rows of the playlist, but only when you click “Import this playlist”.</li>
+        <li>the sound of the track that is playing, but only while you use Listen (see below).</li>
+      </ul>
+      <p>
+        It does not read any other website, and it does not read your messages, comments, account details or anything else
+        on those two sites.
+      </p>
+
+      <h2>Listen</h2>
+      <p>
+        When a track starts playing (or when you press Listen, if you turned automatic listening off in Settings), Trankus
+        listens to the sound of the track playing in that tab for up to about 30 seconds and works out its key, tempo and a
+        few sound measurements: how busy the drums are, how heavy the low end is, how bright and how loud it is, and how
+        much it sounds like an acid line or hard drums. This happens on your computer. The sound is held in memory only for
+        those seconds and then discarded. It is never saved, uploaded or played back, and Trankus never downloads the audio
+        file. Only the resulting numbers are kept: with the track if you save it, and in your listening history (see
+        above).
+      </p>
+      <p>
+        Listen also estimates which broad family a track sounds like (house, techno, acid house and so on). It uses a
+        sound-recognition model that ships inside the extension and runs on your computer; it is never downloaded from or
+        sent to anyone. Trankus keeps the model’s scores and a short numeric fingerprint of the sound, so later guesses can
+        learn from the families you tag and the styles you teach. The extension also ships with a starter set of the same
+        kind of numbers, worked out from public genre playlists, so the first guesses aren’t blind. It contains no audio and
+        nothing about you.
+      </p>
+      <p>
+        You can teach Listen your styles: by picking the style a track belongs to in the panel, by filing a track Listen
+        suggested, or by pasting SoundCloud playlists on a style’s page. For playlists, Trankus plays them in the official
+        SoundCloud player and keeps the same kind of numbers for each track as examples of that style. You can remove any
+        playlist’s examples, export your training as a file, or reset it in Settings.
+      </p>
+      <p>
+        In the Set Builder, “Listen to tracks” does the same for tracks already in your crate. It plays them one by one in
+        the official embedded player and listens through Chrome’s tab sharing. Chrome asks your permission each time, shows
+        that the tab is being shared, and you can stop it at any moment. Only the tab’s own sound is used; the picture is
+        discarded immediately.
+      </p>
+
+      <h2>Network requests</h2>
+      <p>
+        Trankus does not send data to us. It makes two kinds of requests, both directly from your browser to the music site
+        the track belongs to:
+      </p>
+      <ul>
+        <li>
+          <strong>Track lookups.</strong> To fill in a title, artist and artwork, Trankus sends the track or video link to
+          SoundCloud's oEmbed service (soundcloud.com/oembed) or YouTube's oEmbed service (youtube.com/oembed).
+        </li>
+        <li>
+          <strong>Playback.</strong> When you press play in the Set Builder, it loads the official SoundCloud player
+          (w.soundcloud.com) or YouTube player (youtube.com/embed) in a frame.
+        </li>
+      </ul>
+      <p>These requests are handled by SoundCloud and YouTube under their own privacy policies.</p>
+
+      <h2>Your control over your data</h2>
+      <ul>
+        <li><strong>Export:</strong> Settings → Download backup saves everything to a single file you keep.</li>
+        <li><strong>Import:</strong> Settings → Import backup loads a backup, for example on another computer.</li>
+        <li><strong>Training file:</strong> Settings → export or import what you taught Listen, on its own.</li>
+        <li>
+          <strong>Clear history:</strong> Settings → Clear listening history deletes the listening history, including the
+          Listen results kept for tracks you didn’t save, and keeps your saved tracks, styles and sets.
+        </li>
+        <li>
+          <strong>Delete everything:</strong> uninstalling Trankus removes all of its stored data from your Chrome profile.
+          Backup files you downloaded stay where you saved them.
+        </li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>Trankus is not directed at children under 13 and does not knowingly handle data about them.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If this policy changes, the new version will be published at the same address with a new effective date. If Trankus
+        ever starts sending data off your device, for example for an optional sync feature, this policy will say so before
+        that feature is released.
+      </p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: open an issue at <a href="https://github.com/leq382121/SetPrep/issues">github.com/leq382121/SetPrep/issues</a>.</p>
+
+      <footer>Trankus is an independent tool and is not affiliated with SoundCloud or YouTube.</footer>
+    </main>
+  </body>
+</html>

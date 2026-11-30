@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trankus</title>
+    <meta name="description" content="A Chrome extension for DJs: stay on-style while digging on SoundCloud and YouTube, then plan sets with energy blocks." />
+    <style>
+      :root { --ink: #15131c; --chalk: #f1eef7; --haze: #a8a2ba; --rail: #353046; color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--ink); color: var(--chalk); font: 17px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+      main { max-width: 640px; margin: 0 auto; padding: 72px 16px 56px; }
+      .heat { display: flex; gap: 4px; align-items: flex-end; height: 28px; margin-bottom: 20px; }
+      .heat i { width: 7px; border-radius: 2px; }
+      h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 16px; letter-spacing: -0.01em; }
+      p { color: var(--haze); margin: 0 0 16px; }
+      ul { padding: 0; list-style: none; margin: 32px 0; border-top: 1px solid var(--rail); }
+      li { border-bottom: 1px solid var(--rail); }
+      a { color: var(--chalk); }
+      li a { display: block; padding: 14px 0; text-decoration: none; }
+      li a:hover, li a:focus-visible { text-decoration: underline; }
+      a:focus-visible { outline: 2px solid var(--chalk); outline-offset: 3px; border-radius: 2px; }
+      footer { color: var(--haze); font-size: 14px; margin-top: 48px; }
+      figure { margin: 32px 0; }
+      figure img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--rail); background: #1d1a27; }
+      figcaption { color: var(--haze); font-size: 14px; margin-top: 10px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="heat" aria-hidden="true"><i style="height: 40%; background: #2ec5d3"></i><i style="height: 65%; background: #8bd94a"></i><i style="height: 100%; background: #f6a93b"></i><i style="height: 80%; background: #f2494f"></i></div>
+      <h1>Trankus</h1>
+      <p>A Chrome extension for DJs. A small panel next to SoundCloud and YouTube keeps the style you're digging for on screen and estimates which of your styles a track sounds like. A set planner lays out the night as blocks of energy, then you fill them with tracks.</p>
+      <p>Everything stays in your Chrome profile. No account, no server.</p>
+      <figure>
+        <picture>
+          <source srcset="demo-still.png" media="(prefers-reduced-motion: reduce)" />
+          <img src="demo.gif" width="960" height="540" alt="Trankus in use: the panel next to a music site says which of your styles the playing track sounds like, you tick its traits and rate its intensity, then plan a set as energy blocks and fill them with tracks." />
+        </picture>
+        <figcaption>Dig on-style, then plan the set by energy. 40 seconds, demo data.</figcaption>
+      </figure>
+      <ul>
+        <li><a href="privacy-policy.html">Privacy policy</a></li>
+        <li><a href="https://github.com/leq382121/SetPrep/issues">Questions and bug reports</a></li>
+      </ul>
+      <footer>Trankus is an independent tool and is not affiliated with SoundCloud or YouTube.</footer>
+    </main>
+  </body>
+</html>
